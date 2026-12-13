@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers Builds config: serves this folder as a static site.
+  // The live solveeverything.io is served by Vercel; this only drives the
+  // Cloudflare preview build of the "solveeverything" Worker.
+  "name": "solveeverything",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "."
+  },
+  // Needed by `wrangler preview`, which Workers Builds runs on non-main branches.
+  "previews": {}
+}
