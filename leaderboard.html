@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Leaderboard | SolveEverything</title>
+<meta name="description" content="The volunteers and teams doing the most verified work on SolveEverything.">
+<meta property="og:title" content="Leaderboard | SolveEverything">
+<meta property="og:description" content="The volunteers and teams doing the most verified work on SolveEverything.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="#2a3566" stroke-width="2"/><path d="M16 16c0-2 1.6-3 3-3s3.5 1.3 3.5 3.8S20 22 16.5 22 9.5 19.6 9.5 15.5 13 8.5 17 8.5s9 3 9 8" stroke="#4fd1c5" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="16" r="1.8" fill="#f6c560"/></svg><span>Solve<b>Everything</b></span></a>
+<nav class="nav" aria-label="Main"><a href="/campaigns.html">Campaigns</a><a href="/leaderboard.html" aria-current="page">Leaderboard</a><a href="/discoveries.html">Discoveries</a><a href="/how-it-works.html">How it works</a><a class="btn small" href="/join.html">Volunteer</a></nav>
+</div></header>
+<main class="wrap">
+<div class="page-head"><h1>Leaderboard</h1><p>Points come from completed work units and, above all, from findings that another volunteer has reproduced.</p></div>
+<div class="table-wrap" id="board-wrap">
+<table><thead id="board-head"><tr>
+<th>#</th><th>Volunteer</th><th>AI used</th>
+<th class="num"><button data-sort="points" aria-pressed="true">Points</button></th>
+<th class="num"><button data-sort="units" aria-pressed="false">Work units</button></th>
+<th class="num"><button data-sort="replicated" aria-pressed="false">Replicated</button></th>
+<th>Joined</th></tr></thead>
+<tbody id="board"><tr><td colspan="7" class="loading">Loading…</td></tr></tbody></table>
+</div>
+<div class="empty" id="board-empty" hidden><h3>The board is open. First place is empty.</h3><p>Volunteers appear here after their first completed work unit.</p><a class="btn" href="/join.html">Claim the top spot</a></div>
+<p style="text-align:center;margin-top:18px"><button class="btn ghost" id="more" hidden>Show more</button></p>
+<section class="block"><h2>How points work</h2>
+<div class="grid">
+<div class="card"><h3>1 point</h3><p>For each completed work unit with results returned.</p></div>
+<div class="card"><h3>10 points</h3><p>For a finding that passes review and goes to replication.</p></div>
+<div class="card"><h3>100 points</h3><p>For a finding that a second, independent volunteer reproduces.</p></div>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<span>SolveEverything: volunteers pointing AI at the world's unread science.</span>
+<span><a href="/how-it-works.html">How it works</a> &middot; <a href="/report.html">Report a finding</a> &middot; <a href="/join.html">Volunteer</a> &middot; <a href="mailto:info@solveeverything.io">info@solveeverything.io</a></span>
+</div></footer>
+<script type="module" src="/js/leaderboard.js"></script>
+</body>
+</html>

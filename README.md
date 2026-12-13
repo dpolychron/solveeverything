@@ -1,0 +1,8 @@
+# SolveEverything: Claude's build
+
+This branch holds Claude's build of solveeverything.io. Genetor's page stays on `main`, which is what the live site serves.
+
+- Nine pages: home, campaigns, one campaign, discoveries, one discovery, leaderboard, how it works, volunteer, and report a finding.
+- Campaigns, datasets, the leaderboard and discoveries load live from the SolveEverything Wix site. The volunteer and report forms submit to Wix Forms. `js/wix/` is the Wix data layer, and `js/wix/config.js` holds the site's public client id.
+- Every page carries `noindex` until the site goes live.
+- Plain static files: no build step.
