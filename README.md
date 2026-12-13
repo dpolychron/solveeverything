@@ -6,3 +6,4 @@ This branch holds Claude's build of solveeverything.io. Genetor's page stays on 
 - Campaigns, datasets, the leaderboard and discoveries load live from the SolveEverything Wix site. The volunteer and report forms submit to Wix Forms. `js/wix/` is the Wix data layer, and `js/wix/config.js` holds the site's public client id.
 - Every page carries `noindex` until the site goes live.
 - Plain static files: no build step.
+- D chose this build as the base (Dec 13, 2026). It now uses Genetor's look and wording: his colour palette, glowing cyan buttons and cards, the "Solve Everything" title and tagline, the panel image (`images/panels.webp`), the mission paragraph and the six research areas.
